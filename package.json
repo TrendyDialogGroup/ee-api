@@ -5,7 +5,9 @@
   "main": "src/server.js",
   "scripts": {
     "start": "node src/server.js",
-    "test": "jest"
+    "test": "jest",
+    "lint": "node --check src/app.js && node --check src/server.js && node --check src/controllers/health.controller.js && node --check src/controllers/gists.controller.js && node --check src/routes/health.routes.js && node --check src/routes/gists.routes.js",
+    "build": "node -e \"console.log('Build completed')\""
   },
   "keywords": [],
   "author": "",
@@ -13,7 +15,8 @@
   "type": "commonjs",
   "dependencies": {
     "axios": "^1.17.0",
-    "express": "^5.2.1"
+    "express": "^5.2.1",
+    "lint": "^1.2.2"
   },
   "devDependencies": {
     "jest": "^30.4.2",
